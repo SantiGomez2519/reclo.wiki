@@ -2,7 +2,6 @@
 
 1. Deliverable 1
 
----
 
 # Documentation
 
