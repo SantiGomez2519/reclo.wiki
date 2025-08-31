@@ -1,9 +1,11 @@
-## Deliverables
+# 👕 Reclo Wiki 
+
+## 📦 Deliverables
 
 1. [Deliverable 1](Deliverable-1)
 
 
-## Documentation
+## 📝 Documentation
 
 1. [Programming Style Guide](Programming-Style-Guide)
 2. [Programming Rules](Programming-Rules)
