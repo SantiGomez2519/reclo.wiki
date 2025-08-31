@@ -49,4 +49,24 @@ Views are responsible only for displaying data and should remain free of busines
 - **Section definitions:** Define `title`, `subtitle`, and `content` sections clearly.  
 - **Organize views by feature:** Place each view in a folder named after its feature/controller (e.g., `products/available.blade.php`).  
 
-### Routes
+### 🛤️ Routes
+
+Routes define the entry points to your application. They should remain simple, consistent, and always map directly to controller methods. Follow RESTful conventions to ensure clarity and maintainability.
+
+- **Named routes:** Always use named routes in views and controllers to simplify references and make URL changes easier to manage.  
+- **Controller mapping:** Each route must correspond to a controller method.  
+- **Simple and clear URIs:** Use descriptive and intuitive URIs. Avoid unnecessary verbs in the path, since HTTP methods already define the action.  
+  - Example: Use `/users/{id}` instead of `/getUserInfo`.  
+  - Example: Use `/products` instead of `/getProducts`.  
+- **Consistent naming:** Keep route names aligned with their controller methods for readability.  
+- **Avoid deep nesting:** Keep routes flat whenever possible to maintain clarity.  
+- **Parameter naming:** Use meaningful parameter names (e.g., `{id}`, `{userId}`).  
+
+```php
+Route::get('/home', 'App\Http\Controllers\HomeController@index')->name('home.index');
+Route::post('/login', 'App\Http\Controllers\AuthController@login')->name('auth.login');
+Route::get('/products/available', 'App\Http\Controllers\ProductController@available')->name('product.available');
+Route::get('/products/create', 'App\Http\Controllers\ProductController@create')->name('product.create');
+Route::post('/products/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
+Route::get('/products/{id}', 'App\Http\Controllers\ProductController@show')->name('product.show');
+```
