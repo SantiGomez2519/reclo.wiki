@@ -36,6 +36,17 @@ Models should represent a single entity in the application and encapsulate all l
 - **Primary Keys**: Do not create setters for primary keys like `id`.  
 
 
-### VIews
+### 🖼️ Views
+
+Views are responsible only for displaying data and should remain free of business logic. Keep them clean, simple, and focused on presentation.
+
+- **Blade templating:** Use `.blade.php` for all views.  
+- **No raw PHP:** Never use `<?php ?>` tags inside views.  
+- **Getters:** Access object attributes via getters (e.g., `$product->getId()`).  
+- **Layout extends:** All views extend `layouts.app`. Admin views extend `layouts.admin`.  
+- **CSS management:** Application-wide styles go in `app.css`. Admin-specific styles go in `admin.css`.  
+- **Translations:** Always use the `lang()` function for text. Only display raw text if it comes from a variable.  
+- **Section definitions:** Define `title`, `subtitle`, and `content` sections clearly.  
+- **Organize views by feature:** Place each view in a folder named after its feature/controller (e.g., `products/available.blade.php`).  
 
 ### Routes
