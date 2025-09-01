@@ -63,10 +63,6 @@ Routes define the entry points to your application. They should remain simple, c
 - **Parameter naming:** Use meaningful parameter names (e.g., `{id}`, `{userId}`).  
 
 ```php
-Route::get('/home', 'App\Http\Controllers\HomeController@index')->name('home.index');
-Route::post('/login', 'App\Http\Controllers\AuthController@login')->name('auth.login');
-
-Route::get('/products/available', 'App\Http\Controllers\ProductController@available')->name('product.available');
 Route::get('/products/create', 'App\Http\Controllers\ProductController@create')->name('product.create');
 Route::post('/products/save', 'App\Http\Controllers\ProductController@save')->name('product.save');
 Route::get('/products/{id}', 'App\Http\Controllers\ProductController@show')->name('product.show');
