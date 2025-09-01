@@ -1,4 +1,4 @@
-### GitHub Workflow
+### 🐙 GitHub Workflow
 
 To keep the repository clean, consistent, and collaborative, follow these rules for branches, commits, and pull requests.
 
@@ -52,7 +52,7 @@ Use the format:
   - `Test:` adding or fixing tests  
   - `Chore:` maintenance tasks (dependencies, builds, configs)  
 
-- **Message Format:**  
+**Message Format:**  
 ```
 <type> | <action>
 ```
