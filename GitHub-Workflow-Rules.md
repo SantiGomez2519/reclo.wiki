@@ -53,7 +53,9 @@ Use the format:
   - `Chore:` maintenance tasks (dependencies, builds, configs)  
 
 - **Message Format:**  
+```
 <type> | <action>
+```
 
 **Examples:**
 - `fix: resolve cart total calculation issue`  
