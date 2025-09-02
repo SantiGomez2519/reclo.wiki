@@ -6,12 +6,12 @@ Reclo is an innovative e-commerce platform for second-hand clothing that address
 
 ## Principle Links
 
-- **[Deliverable 1](Deliverable-1.md)** - Project overview, verbal model, and technical specifications
-- **[Programming Style Guide](Programming-Style-Guide.md)** - Coding standards and best practices
-- **[Programming Rules](Programming-Rules.md)** - Development guidelines and conventions
+- **[Deliverable 1](Deliverable-1)** - Project overview, verbal model, and technical specifications
+- **[Programming Style Guide](Programming-Style-Guide)** - Coding standards and best practices
+- **[Programming Rules](Programming-Rules)** - Development guidelines and conventions
 
 ## Other Links
 
-- **[GitHub Workflow Rules](GitHub-Workflow-Rules.md)** - CI/CD and workflow guidelines
-- **[Interesting Features](Interesting-Features.md)** - Key features and functionality highlights
-- **[Screenshots](Screenshots.md)** - Visual documentation and app screenshots
+- **[GitHub Workflow Rules](GitHub-Workflow-Rules)** - CI/CD and workflow guidelines
+- **[Interesting Features](Interesting-Features)** - Key features and functionality highlights
+- **[Screenshots](Screenshots)** - Visual documentation and app screenshots
