@@ -69,6 +69,7 @@ Use the format:
   - `Model:` creating, updating, or modifying Eloquent model classes
   - `Migration:` creating, updating, or modifying database migrations
   - `Controller:` creating, updating, or modifying controller classes
+  - `View:` creating, updating, or modifying Blade templates and views
 
 **Message Format:**
 
@@ -79,7 +80,7 @@ Use the format:
 **When to Use Each Type:**
 
 - Use **general types** (`Feat`, `Fix`, `Update`) for broad, multi-file changes or major features
-- Use **Laravel-specific types** (`Model`, `Migration`, `Controller`) when working exclusively on those components
+- Use **Laravel-specific types** (`Model`, `Migration`, `Controller`, `View`) when working exclusively on those components
 - Example: Use `Feat` for "Add user authentication system" but `Model` for "Create User model class"
 
 **Examples:**
@@ -91,6 +92,7 @@ Use the format:
 - `Model | Create all model classes with standard structure`
 - `Migration | Create database tables for core entities`
 - `Controller | Add basic controller templates`
+- `View | Create product listing and detail pages`
 
 - **Use Imperative Mood:**
 - Write commit messages as if giving a command.
