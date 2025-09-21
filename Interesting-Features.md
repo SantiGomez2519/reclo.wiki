@@ -1,5 +1,3 @@
-This document describes the innovative and creative functionalities implemented in the Reclo marketplace that go beyond basic CRUD operations.
-
 ## OTHER FEATURES (ADD THE DOCUMENTATION HERE FOR THE OTHER 3 FEATURES)
 
 ## PDF Invoice Generation
