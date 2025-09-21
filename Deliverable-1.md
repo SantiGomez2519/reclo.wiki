@@ -14,4 +14,3 @@ Reclo is an innovative and appealing platform for all users, especially young pe
 
 ## Arquitecture diagram
 
-
