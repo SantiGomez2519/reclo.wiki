@@ -37,3 +37,32 @@ The Reclo application implements a professional PDF invoice generation system th
 
 ### Technical Approach:
 The implementation uses a file-based CSS inclusion method that reads the external CSS file server-side and injects it into the PDF template. This approach maintains a clean separation of concerns between styling (css) and business logic (php).
+
+## Notifications for sales and swaps
+
+The Reclo application implements a real-time notification system for swap requests and sales updates. This feature ensures that users are informed when new swaps are created, accepted, or rejected, as well as when sales transactions are completed. Notifications are delivered directly to each user’s account, providing smooth communication and improved user experience.
+
+### Key Features:
+- **Event-Based Triggers**: Notifications are automatically dispatched when swap requests are created, accepted, or rejected, and when sales are finalized.
+- **User-Centric Delivery**: Messages are tailored to notify only the involved users in a transaction.
+- **Custom Notification Classes**: Separate notification types for swaps and sales, ensuring clarity and modularity.
+- **Autentication Handling:**: Only the authorized person can complete or respond to a swap request.
+- **Error Handling:**: Avoid invalid transactions through swap status.
+- **Multi-language Support**: Notifications available in English and Spanish.
+
+### Implementation Details:
+
+**Core Logic:**
+
+**User Interface:**
+
+**Styling:**
+
+**Routing:**
+
+
+**Translations:**
+
+
+### Technical Approach:
+The implementation uses Laravel’s built-in notification system, providing a structured way to notify users through database and potential broadcasting channels. Each notification type is encapsulated in its own class, keeping responsibilities clear and maintainable. Notifications are dispatched directly from controllers handling swap or sale events, ensuring that business logic and communication remain tightly integrated while maintaining separation of concerns.
