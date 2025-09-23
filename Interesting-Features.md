@@ -82,7 +82,7 @@ The implementation uses Laravel’s built-in notification system, providing a st
 
 ***
 
-### Sales, Purchases, and Swaps History
+## Sales, Purchases, and Swaps History
 
 The Reclo application provides users with a complete history of their activity, including sales (as sellers), purchases (as buyers), and swap requests (initiated and received). This feature improves transparency and user experience by centralizing key historical data with proper internationalization.
 
