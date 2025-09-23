@@ -81,3 +81,44 @@ The Reclo application implements a real-time notification system for swap reques
 
 ### Technical Approach:
 The implementation uses Laravel’s built-in notification system, providing a structured way to notify users through database and potential broadcasting channels. Each notification type is encapsulated in its own class, keeping responsibilities clear and maintainable. Notifications are dispatched directly from controllers handling swap or sale events, ensuring that business logic and communication remain tightly integrated while maintaining separation of concerns.
+
+***
+
+## Sales, Purchases, and Swaps History
+
+The Reclo application provides users with a complete history of their activity, including sales (as sellers), purchases (as buyers), and swap requests (initiated and received). This feature improves transparency and user experience by centralizing key historical data with proper internationalization.
+
+### Key Features:
+- **Sales History (Seller)**: Shows products sold by the user, buyer info, sale date, and review status.
+- **Purchases History (Buyer)**: Lists past orders with products purchased and access to details.
+- **Swap Requests**:  Displays initiated and received swaps with statuses and quick actions.
+- **Internationalized UI**: All texts translated via language files.
+- **Sorted by Recency**: Most recent activity first for quick access.
+
+### Implementation Details:
+
+**Core Logic:**
+- `app/Http/Controllers/CustomUserController.php` (lines 28-34):  Loads seller’s sales history with `order.buyer` and `review`, ordered by `updated_at`.
+- `app/Http/Controllers/OrderController.php` (lines 20-29): Lists buyer’s orders with products, ordered by `created_at`.
+- `app/Http/Controllers/SwapRequestController.php` (lines 25-35): Gathers all swap requests initiated by or received by the user, ordered by `updated_at`.
+
+**User Interface:**
+- `resources/views/user/profile.blade.php` (lines 82-176): Sales history tab UI with product card, buyer, price, date sold, category, condition, size, and review visualization
+- `resources/views/swap-request/index.blade.php` (lines 6-116): Swap requests history with status badges (Accepted/Rejected/Pending/Counter Proposed), images, metadata, and action links
+- Orders UI is accessible via `orders.index` and `orders.show` (controller-backed); standard buyer history listing with details
+
+**Routing:**
+- `routes/web.php`:
+   - Profile: `user.profile` (line 28).
+   - Orders (Purchases): `orders.index`, `orders.show` (lines 54-55).
+   - Swaps: `swap-request.index`, `swap-request.show`, `swap-request.receive`, `swap-request.finalize` (lines 65, 67, 69, 70). 
+
+**Translations:**
+- `resources/lang/en/user.php` and `resources/lang/es/user.php`: Keys for profile, sales labels, buyer, price, dates, rating, and empty states
+- `resources/lang/en/swap.php` and `resources/lang/es/swap.php`: Keys for swap list, statuses, labels, and messages
+- `resources/lang/en/home.php` and `resources/lang/es/home.php`: Common labels like “last updated” and “go home” used in swap history
+
+### Technical Approach:
+- Sales are derived from Product where seller_id = current_user and order_id is present, ensuring only completed sales are shown and allowing access to buyer and review data through eager loading.
+- Purchases come from Order where buyer_id = current_user, listing orders with related products.
+- Swaps aggregate both initiated and received requests using a combined query on initiator_id and desiredItem.seller_id, with updated timestamps to surface the most recent interactions first.
