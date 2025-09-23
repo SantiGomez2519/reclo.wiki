@@ -15,3 +15,10 @@ Reclo is an innovative e-commerce platform for second-hand clothing that address
 - **[GitHub Workflow Rules](GitHub-Workflow-Rules)** - CI/CD and workflow guidelines
 - **[Interesting Features](Interesting-Features)** - Key features and functionality highlights
 - **[Screenshots](Screenshots)** - Visual documentation and app screenshots
+
+## Team Members
+
+- Santiago Gómez Ospina
+- Pablo Cabrejos
+- Isabella Camacho
+- Sofía Flores
