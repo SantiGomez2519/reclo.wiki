@@ -43,7 +43,7 @@ Views are responsible only for displaying data and should remain free of busines
 - **Blade templating:** Use `.blade.php` for all views.  
 - **No raw PHP:** Never use `<?php ?>` tags inside views.  
 - **Getters:** Access object attributes via getters (e.g., `$product->getId()`).  
-- **Layout extends:** All views extend `layouts.app`. Admin views extend `layouts.admin`.  
+- **Layout extends:** All views extend `layouts.app`. Admin views extend `admin.layouts.app`.  
 - **CSS management:** Application-wide styles go in `app.css`. Admin-specific styles go in `admin.css`.  
 - **Translations:** Always use the `lang()` function for text. Only display raw text if it comes from a variable.  
 - **Section definitions:** Define `title`, `subtitle`, and `content` sections clearly.  
