@@ -1,5 +1,49 @@
 ## Team logo
 
+> **Slogan:** *Second chances, timeless style*
+
+---
+
+Brand Concept – Reclo
+
+Reclo is environmental awareness, it is style, it is warmth.
+It is born from the idea that fashion should not only be about trends, but about responsibility, purpose, and timeless value. Reclo seeks to create awareness about conscious consumption, offering people the opportunity to extend the life of every garment and reduce the impact of fashion on our planet.
+
+By giving clothes a second life, Reclo celebrates the stories woven into each piece while inspiring new ones. Every purchase and every sale is more than a transaction—it is a choice that helps reduce waste, save resources, and protect the environment.
+
+At its core, Reclo stands for sustainability made accessible. We believe that circular fashion should not be exclusive; it should be for everyone. Our platform provides a warm, trustworthy, and user-friendly space where people can find style that feels personal, meaningful, and aligned with their values.
+
+Reclo represents a new way of experiencing fashion: one that is conscious, timeless, and caring. A space where sustainability and elegance coexist, and where second chances become part of a greater movement towards a better future.**Reclo is environmental awareness, it is style, it is warmth.**
+It represents a new way of experiencing fashion: one that is conscious, timeless, and caring. By giving clothes a second chance, Reclo creates a space where sustainability and elegance coexist.
+
+Our color palette reflects these values:
+
+* **Dusty Blue (#6D9DC5)**
+  Symbolizes trust, serenity, and clarity. It conveys confidence in the platform and calmness in the shopping experience.
+
+* **Sage Green (#88B490)**
+  Represents sustainability, renewal, and a direct connection with nature. It highlights Reclo’s commitment to circular fashion and environmental responsibility.
+
+* **Warm Coffee (#8B6B4E)**
+  Adds warmth, familiarity, and a human touch. It creates a sense of home and belonging, reinforcing the idea that every garment deserves a new story.
+
+* **Light Neutral (#F7F5F2)**
+  Ensures cleanliness, minimalism, and balance in the digital experience. It acts as a canvas where products take center stage.
+
+* **Charcoal (#2E2E2E)**
+  Provides strong readability and timeless elegance. It anchors the brand with seriousness and professionalism.
+
+Together, these colors embody Reclo’s essence: **Second chances, timeless style.**
+
+Whole BrandBook  here: https://www.canva.com/design/DAGyAyxbsnc/3Jns2vM42Uy33IaZMaVEPA/edit?utm_content=DAGyAyxbsnc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
+
+<img width="970" height="551" alt="image" src="https://github.com/user-attachments/assets/fb44a7f0-20d1-44a3-a573-9bac6cffbad0" />
+
+
+<img width="974" height="564" alt="image" src="https://github.com/user-attachments/assets/53335d2a-2671-4c04-89ed-b673b5d4a8b8" />
+
+
+---
 
 ## Defined verbal model
 
