@@ -55,3 +55,49 @@ Reclo is an innovative and appealing platform for all users, especially young pe
 
 ## Arquitecture diagram
 
+<img width="1330" height="787" alt="Reclo MVC Architecture Diagram" src="https://github.com/user-attachments/assets/b0a21bef-9ada-4e0b-a4ef-c9efb8e9c6ef" />
+
+### **Important note:**
+
+The MVC relationships below follow this notation: **Controller** → `[view.one, view.two]` → **Model**
+
+This means that the Controller returns those Blade views and primarily reads/writes the specified Model.
+
+## MVC Relationships
+
+### CustomUser Model
+- Auth\LoginController → [auth.login] → CustomUser Model (customer login form/session)
+- Auth\RegisterController → [auth.register] → CustomUser Model (customer registration)
+- CustomUserController → [user.profile, user.edit] → CustomUser Model (manages customer profile display and edit)
+- Admin\AdminCustomUserController → [admin.customuser.index, admin.customuser.show, admin.customuser.create, admin.customuser.edit] → CustomUser Model (admin CRUD for customers)
+- SwapRequestController → [swap-request.index, swap-request.show, swap-request.create, swap-request.receive, swap-request.finalize] → CustomUser Model (references initiator/respondent users during swaps)
+- Admin\AdminDashboardController → [admin.dashboard] → CustomUser Model (displays total customers)
+
+### User Model
+- Admin\AdminLoginController → [admin.auth.login] → User Model (admin authentication)
+
+### Product Model
+- ProductController → [product.index, product.create, product.show, product.edit, product.my-products, product.search] → Product Model (manages product CRUD, listing, search, and "my products")
+- ReviewController → [reviews.create] → Product Model (creates a review for a product)
+- ShoppingCartController → [cart.index, cart.checkout] → Product Model (lists cart products and prepares checkout)
+- OrderController → [orders.index, orders.show] → Product Model (displays products within orders)
+- Admin\AdminProductController → [admin.product.index, admin.product.show, admin.product.create, admin.product.edit] → Product Model (admin-side product CRUD)
+- Admin\AdminDashboardController → [admin.dashboard] → Product Model (displays total products)
+- SwapRequestController → [swap-request.index, swap-request.show, swap-request.create, swap-request.receive, swap-request.finalize] → Product Model (selects desired/offered products for swaps)
+
+### Order Model
+- OrderController → [orders.index, orders.show] → Order Model (lists and shows the customer orders)
+- ShoppingCartController → [cart.index, cart.checkout] → Order Model (creates orders from cart on checkout)
+
+### SwapRequest Model
+- SwapRequestController → [swap-request.index, swap-request.show, swap-request.create, swap-request.receive, swap-request.finalize] → SwapRequest Model (manages the swap lifecycle)
+
+### Review Model
+- ReviewController → [reviews.create] → Review Model (captures review content)
+- ProductController → [product.show] → Review Model (exposes product review relation)
+
+## Additional Controllers (without specific models)
+- HomeController → [home.index] (landing page)
+- NotificationController → [notification.index] (lists user notifications)
+- LanguageController → [] (switches UI locale)
+- Layouts and shared views → [layouts.app, admin.layouts.app] (inherited by feature views)
