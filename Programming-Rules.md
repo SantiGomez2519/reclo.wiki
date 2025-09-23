@@ -8,8 +8,7 @@ Controllers should stay clean, simple, and focused on handling HTTP requests. Bu
 - **Return and Parameter Types**: Always declare return types and specify parameter types.  
 - **Clear Method Names**: Methods should clearly describe their purpose.  
 - **Thin Controllers**: Delegate reusable logic to services or utils.  
-- **Passing Data to Views**: Use `$viewData` to send information to views.  
-- **Session Data**: Use session variables to send messages or alerts.  
+- **Passing Data to Views**: Use `$viewData` to send information to views.
 - **Translations**: Use language files (`/lang`) for all text output.  
 - **Error Handling**: Handle errors gracefully and return informative messages.  
 
