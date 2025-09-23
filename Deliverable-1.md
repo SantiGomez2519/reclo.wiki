@@ -37,10 +37,10 @@ Together, these colors embody Reclo’s essence: **Second chances, timeless styl
 
 Whole BrandBook  here: https://www.canva.com/design/DAGyAyxbsnc/3Jns2vM42Uy33IaZMaVEPA/edit?utm_content=DAGyAyxbsnc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
 
-<img width="970" height="551" alt="image" src="https://github.com/user-attachments/assets/fb44a7f0-20d1-44a3-a573-9bac6cffbad0" />
+<img width="970" height="auto" alt="image" src="https://github.com/user-attachments/assets/fb44a7f0-20d1-44a3-a573-9bac6cffbad0" />
 
 
-<img width="974" height="564" alt="image" src="https://github.com/user-attachments/assets/53335d2a-2671-4c04-89ed-b673b5d4a8b8" />
+<img width="974" height="auto" alt="image" src="https://github.com/user-attachments/assets/53335d2a-2671-4c04-89ed-b673b5d4a8b8" />
 
 ## Defined verbal model
 
