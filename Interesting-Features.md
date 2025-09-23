@@ -84,7 +84,7 @@ The implementation uses Laravel’s built-in notification system, providing a st
 
 ***
 
-## Sales, Purchases, and Swaps History
+### Sales, Purchases, and Swaps History
 
 The Reclo application provides users with a complete history of their activity, including sales (as sellers), purchases (as buyers), and swap requests (initiated and received). This feature improves transparency and user experience by centralizing key historical data with proper internationalization.
 
@@ -122,3 +122,38 @@ The Reclo application provides users with a complete history of their activity, 
 - Sales are derived from Product where seller_id = current_user and order_id is present, ensuring only completed sales are shown and allowing access to buyer and review data through eager loading.
 - Purchases come from Order where buyer_id = current_user, listing orders with related products.
 - Swaps aggregate both initiated and received requests using a combined query on initiator_id and desiredItem.seller_id, with updated timestamps to surface the most recent interactions first.
+
+***
+## Product Search and Filtering System
+
+The Reclo application features a comprehensive search and filtering system, enabling users to efficiently find specific items from a large catalog of products. This system supports multi-faceted searches, combining keyword matching with precise attribute-based filtering to deliver accurate and relevant results.
+
+### Key Features:
+- **Intelligent Keyword Search:** Searches against product titles and descriptions, with smart handling of plurals by also matching the singular form of search terms (e.g., “jackets” will also find “jacket”).  
+- **Multi-Attribute Filtering:** Users can refine their search by Category, Size, Condition, and a Price Range (minimum and maximum).  
+- **Persistent Filters:** The search page dynamically displays the currently applied filters and pre-fills the form with the user’s selections, making it easy to adjust search criteria.  
+- **Integrated UI:** A search bar is conveniently located in the main navigation header for site-wide access, while a more advanced filtering form is available on the dedicated search results page.  
+- **Multi-language Support:** All interface elements, including labels, buttons, and placeholders, are fully translated for both English and Spanish users.  
+
+### Implementation Details:
+
+#### Core Logic:
+- `app/Http/Controllers/ProductController.php` (lines 188-240): The `search` method receives the request, dynamically builds an Eloquent query with all the specified keyword and filter conditions, and fetches the corresponding products.  
+
+#### User Interface:
+- `resources/views/layouts/app.blade.php` (lines 70-78): Implements the primary search bar in the application’s main navigation header.  
+- `resources/views/product/search.blade.php` (lines 1-251): Contains the complete UI for the search page, including the advanced filter form and the grid display for the search results.  
+
+#### Styling:
+- `public/css/app.css`: General application styles, including rules that apply to the search forms and results layout, which are built on Bootstrap components.  
+
+#### Routing:
+- `routes/web.php` (line 32): Defines the GET route `/products/search` that maps to the `search` method in the `ProductController`.  
+
+#### Translations:
+- `resources/lang/en/product.php` (lines 138-154): Provides English text for the search page UI (filter labels, buttons, result messages).  
+- `resources/lang/es/product.php` (lines 138-154): Provides Spanish translations for the search page UI.  
+- `resources/lang/en/layout.php`: Contains the translation for the navbar search bar placeholder.  
+
+### Technical Approach:
+The search functionality is built around a single controller action that leverages the power of Laravel's Eloquent ORM. It dynamically constructs a database query by appending `WHERE` clauses based on the GET parameters present in the URL. This design creates a flexible and RESTful implementation where search results can be easily bookmarked and shared. The frontend is composed of Blade templates populated with data from the controller, while Laravel's localization system ensures a seamless bilingual experience.
