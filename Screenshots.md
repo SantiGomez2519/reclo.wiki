@@ -11,7 +11,3 @@
 <img width="1915" height="auto" alt="Captura de pantalla 2025-09-22 194139" src="https://github.com/user-attachments/assets/a722c342-3f15-470f-a3ee-b6e99d5d1ee0" />
 <img width="1915" height="auto" alt="Captura de pantalla 2025-09-22 194252" src="https://github.com/user-attachments/assets/4cda68bf-80a8-4fe4-9243-39327322dbe4" />
 
-
-
-## Swap page with notifications
-<img width="1919" height="auto" alt="Captura de pantalla 2025-09-22 194552" src="https://github.com/user-attachments/assets/56a17825-b907-4a1f-9121-502459c09339" />
