@@ -55,7 +55,7 @@ Reclo is an innovative and appealing platform for all users, especially young pe
 
 ## Arquitecture diagram
 
-<img width="1330" height="787" alt="Reclo MVC Architecture Diagram" src="https://github.com/user-attachments/assets/b0a21bef-9ada-4e0b-a4ef-c9efb8e9c6ef" />
+![Arquitecture diagram](https://github.com/user-attachments/assets/b0a21bef-9ada-4e0b-a4ef-c9efb8e9c6ef)
 
 ### **Important note:**
 
