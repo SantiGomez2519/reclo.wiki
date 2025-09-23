@@ -1,5 +1,3 @@
-## OTHER FEATURES (ADD THE DOCUMENTATION HERE FOR THE OTHER 2 FEATURES)
-
 ## PDF Invoice Generation
 
 The Reclo application implements a professional PDF invoice generation system that allows customers to download detailed invoices for their completed orders. This feature provides a complete business document with company branding, order details, and automated invoice numbering.
