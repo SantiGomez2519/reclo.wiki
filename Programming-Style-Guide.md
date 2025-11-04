@@ -22,7 +22,7 @@ composer require laravel/pint --dev
 
 ### Usage
 
-Apply Pint’s formatting rules by running:
+Apply Pint’s formatting rules by running in the project’s root directory:
 
 ```bash
 ./vendor/bin/pint
