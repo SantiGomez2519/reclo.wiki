@@ -51,8 +51,7 @@ The system will allow an administrator user to have overall control of the appli
 Reclo is an innovative and appealing platform for all users, especially young people seeking unique second-hand clothing as an alternative to the overwhelming volume of mass-produced items from major fast fashion brands. Our goal is to generate a circular fashion trend and be a benchmark for virtual second-hand stores, thereby contributing to the care of the environment and do our part to stay within the limits of pollution and consumption that our planet can handle.
 
 ## Class diagram 
-![clases_reclo](https://github.com/user-attachments/assets/c25d911f-6041-4a4c-a8e1-814702e41b65)
-
+![reclo_class_diagram](https://github.com/user-attachments/assets/0eb2c316-dc20-4af4-bcbb-f063783a11a2)
 
 ## Arquitecture diagram
 
